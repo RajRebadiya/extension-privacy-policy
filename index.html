@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - Hotstar Login</title>
+    <style>
+      :root {
+        --bg: #f7f8fb;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #0f62fe;
+        --border: #e5e7eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 860px;
+        margin: 40px auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 28px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 30px;
+      }
+      h2 {
+        margin-top: 28px;
+        margin-bottom: 8px;
+        font-size: 20px;
+      }
+      p,
+      li {
+        font-size: 15px;
+      }
+      .meta {
+        color: var(--muted);
+        margin-bottom: 20px;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      ul {
+        margin: 8px 0 0 18px;
+        padding: 0;
+      }
+      code {
+        background: #f3f4f6;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 1px 6px;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="card">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>Extension:</strong> Hotstar Login<br />
+          <strong>Effective date:</strong> February 11, 2026
+        </p>
+
+        <p>
+          This Privacy Policy explains how the Hotstar Login browser extension handles information when you use the extension.
+        </p>
+
+        <h2>1. Information We Process</h2>
+        <p>The extension may process the following data:</p>
+        <ul>
+          <li>
+            <strong>Login token entered by you</strong> in the extension popup to verify access.
+          </li>
+          <li>
+            <strong>Hotstar cookie data</strong> required to establish your session on <code>hotstar.com</code>.
+          </li>
+          <li>
+            <strong>Local extension state</strong> (for example: enabled/disabled status and activity timestamps) stored in browser local storage.
+          </li>
+        </ul>
+
+        <h2>2. How Information Is Used</h2>
+        <ul>
+          <li>To verify the token you provide through the extension backend endpoint.</li>
+          <li>To apply valid session cookies on <code>hotstar.com</code> for login.</li>
+          <li>To clear cookies and local data when requested, on inactivity logic, or when the extension is disabled/suspended.</li>
+          <li>To enforce in-page behavior related to account/session safety features on supported Hotstar pages.</li>
+        </ul>
+
+        <h2>3. Network Requests</h2>
+        <p>
+          When you submit a token, the extension sends it to:
+          <code>https://hotstar.daddypharma.com/api/verify-token</code>
+          with a platform identifier. This request is used only for token verification and obtaining session cookie data required for login.
+        </p>
+
+        <h2>4. Data Storage</h2>
+        <ul>
+          <li>Data is primarily stored locally in your browser via <code>chrome.storage.local</code>.</li>
+          <li>The extension can remove Hotstar cookies and clear local extension data automatically or on user action.</li>
+        </ul>
+
+        <h2>5. Data Sharing</h2>
+        <p>
+          We do not sell your personal information. Data entered in the extension is processed only as needed to provide extension functionality, including token verification through the backend service listed above.
+        </p>
+
+        <h2>6. Security</h2>
+        <p>
+          Reasonable steps are taken to limit processing to what is necessary for authentication/session management. However, no transmission or storage system is guaranteed to be 100% secure.
+        </p>
+
+        <h2>7. Children’s Privacy</h2>
+        <p>
+          This extension is not intended for children under 13, and we do not knowingly collect personal data from children.
+        </p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time. Updates will be reflected by changing the effective date on this page.
+        </p>
+
+        <h2>9. Contact</h2>
+        <p>
+          For questions about this Privacy Policy, contact: <strong>rajrebadiya02@gmail.com</strong>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
